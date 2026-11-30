@@ -1607,7 +1607,7 @@ NF_CSS = """<style>
 .nfw a.lang span.on { background: #fff; color: var(--navy); }
 .nfw a.lang:hover span:not(.on) { background: rgba(3,10,30,.06); }
 .nfw .mm-burger i { background: var(--ink); }
-.nfw .mm-panel, .nfw .mm-sheet { background: rgba(5,24,63,.9); color: #fff; }
+body:has(.nfw) .mm-panel, body:has(.nfw) .mm-sheet { background: rgba(5,24,63,.9); color: #fff; }
 /* a grid, not absolute positions: the stamps can never sit on the text. Sides arc in "(" and ")", two more below. */
 .nf-stage { --st: clamp(80px, 6.6vw, 98px); --arc: clamp(18px, 2.6vw, 44px);
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 440px) minmax(0, 1fr); grid-template-areas: "l c r" "l b r";
