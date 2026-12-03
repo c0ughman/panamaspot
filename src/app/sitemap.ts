@@ -195,6 +195,20 @@ function entries(): MetadataRoute.Sitemap {
         alternates,
       }));
     }),
+    // Partner funnel (live 2026-12-03): the page for businesses, an EN/ES hreflang pair.
+    ...(["partners", "es/partners"] as const).map((path) => ({
+      url: `${siteConfig.url}/${path}`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly" as const,
+      priority: 0.5,
+      alternates: {
+        languages: {
+          en: `${siteConfig.url}/partners`,
+          es: `${siteConfig.url}/es/partners`,
+          "x-default": `${siteConfig.url}/partners`,
+        },
+      },
+    })),
     {
       // Bocas is a destination hub like the other three, but English-only for
       // now (the Spanish cluster is a single article), so it cannot use hub()

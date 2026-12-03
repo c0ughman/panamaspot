@@ -6,7 +6,7 @@ re-run after a template fix. A page that fails check() is not written.
 
   python3 scripts/reskin_old_guides.py --dry                 # convert all 80 in memory, report, write nothing
   python3 scripts/reskin_old_guides.py --page=articles/x     # convert and write one page (repeatable)
-Then run scripts/evalley_cta_rollout.py --page=articles/x.html for the new CTAs.
+Then run scripts/partner_cta_rollout.py --page=articles/x.html for the partner boxes.
 """
 import html, json, re, subprocess, sys
 from pathlib import Path
@@ -417,7 +417,7 @@ def main_text(s, new):
     h = s[s.index("<body"):]
     h = re.sub(r"<style\b.*?</style>|<script\b.*?</script>|<svg\b.*?</svg>", " ", h, flags=re.S)
     if new:
-        h = re.sub(r"<!--evx:\w+-->.*?<!--/evx-->", " ", h, flags=re.S)
+        h = re.sub(r"<!--(?:evx|psx):\w+-->.*?<!--/(?:evx|psx)-->", " ", h, flags=re.S)
         h = h[h.index('<article class="article"'):h.index("</article>")]
     else:
         h = re.sub(r"<!--EVB-CTA:\w+-->.*?<!--/EVB-CTA:\w+-->", " ", h, flags=re.S)

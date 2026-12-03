@@ -1,4 +1,7 @@
-"""Put the approved E-Valley Bikes CTA blocks on V2 guides about Boquete or El Valle.
+"""RETIRED 2026-12-03: the E-Valley partnership ended; scripts/partner_cta_rollout.py replaced these boxes on every guide.
+Do not run it (it would put E-Valley back). Kept for its history and its --strip.
+
+Put the approved E-Valley Bikes CTA blocks on V2 guides about Boquete or El Valle.
 
 Copy, images and markup come from design/evalley-cta (copy.json + build.py), so the live blocks are
 exactly what the user approved in the copy sheet. Four placements per page:

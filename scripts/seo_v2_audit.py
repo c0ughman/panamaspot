@@ -643,7 +643,7 @@ def audit_page(p, site, ctx):
                 sz = f.stat().st_size; local_bytes += sz
                 if sz > 350_000: heavy.append(f"{f.name} {sz // 1024}KB")
                 d = img_dims(f)
-                if d and (i.inside("article") or i.inside(cls="gal")) and not i.inside(cls="evx") and d[0] < 800: small.append(f"{f.name} {d[0]}px")
+                if d and (i.inside("article") or i.inside(cls="gal")) and not i.inside(cls="evx") and not i.inside(cls="psx") and d[0] < 800: small.append(f"{f.name} {d[0]}px")
     r.ok(C, "local-files-exist", not missing, f"{len(missing)} image files missing", "fail", "; ".join(missing[:3]))
     r.ok(C, "modern-format", sum(v for k, v in exts.items() if k in ("webp", "avif", "svg")) >= .8 * max(1, len(imgs)),
          f"formats {dict(exts)}", "warn")

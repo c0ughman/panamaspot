@@ -384,7 +384,6 @@ def page(title, body, hero_preload, lang="en", head=None):
 <script>(function(){{var d=document.documentElement,f=document.fonts;if(!f||!f.load)return;d.classList.add("fw");var done=function(){{d.classList.remove("fw")}};
 Promise.all(["400 1em GildaC","650 1em GildaC","700 1em GildaC","400 1em 'Hanken Grotesk'","500 1em 'Hanken Grotesk'","600 1em 'Hanken Grotesk'","700 1em 'Hanken Grotesk'"].map(function(x){{return f.load(x)}})).then(done,done);setTimeout(done,1500)}})();</script>
 <noscript><style>.fw .hero > .wrap {{ opacity: 1; }}</style></noscript>
-<!--evx:css--><link rel="stylesheet" href="/css/evalley-cta.css"><!--/evx:css-->
 </head><body>
 {body}
 {D["foot"]}
@@ -635,7 +634,8 @@ build_hub("articles/boquete", "boquete-hub.html", dict(dek="A cool, green coffee
     icons=[("mountain", "1,200 m", "Elevation"), ("pin", "Chiriquí", "Province"), ("peak", "3,475 m", "Volcán Barú"), ("bus", "1 hr", "To the Costa Rican border"), ("book", "24 guides", "In this library")],
     glance=[("Getting there", "Fly to David", "then 45 min by road; 7 hrs by bus"), ("When to go", "Dec–Apr", "driest months; mist any time"),
             ("How long", "3 days", "a fourth for Volcán Barú"), ("Getting around", "Walk town", "bike, taxi or car beyond it")],
-    tweak=_boquete, cta=_bq_cta, hero_in_thumbs=True, tile_photo={"/articles/boquete-cycling-routes": "/images/v2/evalley-boquete-ebike-riders-640.webp"},
+    tweak=_boquete, hero_in_thumbs=True,   # E-Valley banner removed 2026-12-03 (partnership ended)
+    tile_photo={"/articles/boquete-cycling-routes": "/images/v2/evalley-boquete-ebike-riders-640.webp"},
     gallery=[("/images/v2/volcan-baru-emerging-through-clouds-d35d9b87-hero-1280.webp", "Volcán Barú rising through cloud above forested slopes."),
              ("/images/v2/resplendent-quetzal-646deb1a-gallery.webp", "A resplendent quetzal, the bird most birders come to Boquete for."),
              ("/images/v2/red-coffee-cherries-at-peak-ripeness-35629753-wide.webp", "Red coffee cherries at peak ripeness on the slopes of Volcán Barú."),
@@ -649,7 +649,7 @@ build_hub("es/articles/el-valle-de-anton", "el-valle-hub-es.html", dict(dek="Un 
     icons=[("mountain", "600 m", "De altura"), ("pin", "Coclé", "Provincia"), ("crater", "5 km", "De cráter de lado a lado"), ("bus", "2 h", "Desde la capital"), ("book", "29 guías", "En esta biblioteca")],
     glance=[("Cómo llegar", "2½ h en bus", "desde Albrook; 2 h en carro"), ("Cuándo ir", "Dic–abr", "la temporada seca"),
             ("Cuánto quedarse", "Un día", "dos noches, mejor"), ("Cómo moverse", "En bici", "senderos a 10–25 min")],
-    cta=B.blocks("elvalle-es")["banner"],
+    # E-Valley banner removed 2026-12-03 (partnership ended)
     topic_img={0: ("/images/v2/forested-foothills-rising-toward-the-cerro-c28c8ac8-hero-1280.webp", "Laderas boscosas que suben hacia el Cerro Gaital."),
                2: ("/images/v2/jaguar-at-el-nispero-12861718-hero-1280.webp", "Un jaguar en el Zoológico El Níspero."),
                3: ("/images/el-valle/elvalle-flowermarket.webp", "Plantas y flores a la venta bajo el techo del mercado de El Valle"), 4: ('/images/v2/la-entrada-al-valle-por-carretera-d9c1199f-wide.webp', 'La entrada al valle por carretera, con el cerro cerrando el fondo — los últimos kilómetros de la subida.')},
@@ -695,7 +695,7 @@ build_hub("es/articles/boquete", "boquete-hub-es.html", dict(dek="Un pueblo cafe
     icons=[("mountain", "1,200 m", "De altura"), ("pin", "Chiriquí", "Provincia"), ("peak", "3,475 m", "Volcán Barú"), ("bus", "1 h", "A la frontera con Costa Rica"), ("book", "24 guías", "En esta biblioteca")],
     glance=[("Cómo llegar", "Vuelo a David", "y 45 min por carretera; 7 h en bus"), ("Cuándo ir", "Dic–abr", "los meses más secos; neblina siempre"),
             ("Cuánto quedarse", "3 días", "un cuarto para el Volcán Barú"), ("Cómo moverse", "A pie", "bici, taxi o carro fuera del pueblo")],
-    cta=_bq_cta_es, hero_in_thumbs=True,
+    hero_in_thumbs=True,   # E-Valley banner removed 2026-12-03
     topic_img={0: ("/images/v2/volcan-baru-in-a-cloud-shroud-wide.webp", "La cumbre del Volcán Barú sobre una franja de nubes."),
                1: ("/images/v2/al-in-los-quetzales-national-park-photo-hero-1280.webp", "Un quetzal posado en una rama cubierta de musgo.")},
     gallery=[("/images/v2/volcan-baru-emerging-through-clouds-d35d9b87-hero-1280.webp", "El Volcán Barú entre las nubes, sobre laderas de bosque."),
@@ -711,7 +711,7 @@ build_hub("articles/el-valle-de-anton", "el-valle-hub.html", dict(dek="A town in
     icons=[("mountain", "600 m", "Elevation"), ("pin", "Coclé", "Province"), ("crater", "5 km", "Crater, rim to rim"), ("bus", "2 hrs", "From Panama City"), ("book", "19 guides", "In this library")],
     glance=[("Getting there", "2½ hrs by bus", "from Albrook; 2 hrs by car"), ("When to go", "Dec–Apr", "the dry season"),
             ("How long", "A day", "two nights is better"), ("Getting around", "By bike", "trails 10–25 min away")],
-    cta=B.blocks("elvalle-en")["banner"],
+    # E-Valley banner removed 2026-12-03 (partnership ended)
     topic_img={0: ("/images/v2/forested-foothills-rising-toward-the-cerro-c28c8ac8-hero-1280.webp", "Forested foothills rising toward Cerro Gaital.")},
     gallery=[('/images/v2/cortinas-de-agua-sobre-roca-cubierta-f60dd697-hero-1280.webp', 'Curtains of water over rock at Chorro El Macho.'),
              ('/images/v2/dusk-settling-over-el-valle-from-22d3aa14-wide.webp', 'El Valle at dusk from the crater rim.'),
