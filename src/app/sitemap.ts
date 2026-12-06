@@ -1316,6 +1316,62 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2026-11-12"),
     },
+    {
+      ...guide(
+        "articles/luxury-hotels-panama-city-panama",
+        "https://panamaspot.com/images/social/luxury-hotels-panama-city-panama-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "articles/casco-viejo-hotels-by-budget",
+        "https://panamaspot.com/images/social/casco-viejo-hotels-by-budget-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "articles/flights-to-san-blas-from-albrook",
+        "https://panamaspot.com/images/social/flights-to-san-blas-from-albrook-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "es/articles/vuelo-a-contadora-avioneta-albrook",
+        "https://panamaspot.com/images/social/vuelo-a-contadora-avioneta-albrook-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "articles/private-charter-flights-panama",
+        "https://panamaspot.com/images/social/private-charter-flights-panama-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "es/articles/alquiler-de-yate-panama",
+        "https://panamaspot.com/images/social/alquiler-de-yate-panama-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "articles/yacht-charter-panama-bareboat-vs-crewed",
+        "https://panamaspot.com/images/social/yacht-charter-panama-bareboat-vs-crewed-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
+    {
+      ...guide(
+        "articles/pearl-islands-yacht-charter",
+        "https://panamaspot.com/images/social/pearl-islands-yacht-charter-share.jpg",
+      ),
+      lastModified: new Date("2026-12-06"),
+    },
     // ── /PS-V2 guides ──
   ];
 }
