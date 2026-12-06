@@ -3,7 +3,8 @@
 Replaces the E-Valley Bikes boxes (removed completely: blocks, stylesheet, click tracking) and adds the
 partner boxes in the same four places on every guide that uses the V2 template:
   banner (end of section 1), offer (end of section 3), rail (under "Need to know", trimmed to 3 bullets),
-  closer (after the photo gallery, or before the footer when there is none).
+  closer (after the photo gallery; with no gallery, just above "Keep exploring"; else before the footer).
+  So the closer always sits above "Keep exploring", on every guide.
 English guides link to /partners, Spanish guides get the Spanish boxes and link to /es/partners.
 The box markup comes from scripts/partner_preview.py (blocks(), the approved copy and photos), so the
 live boxes are exactly the ones approved in the previews.
@@ -81,8 +82,11 @@ def apply(html, lang):
         html = html[:ul] + "".join(lis[:KNOW_MAX]) + html[k:]
     j = html.index("</div>", html.index("</ul>", i)) + len("</div>")
     html = html[:j] + r + html[j:]
+    # closer: after the photo gallery; on guides without one, still above "Keep exploring" (same order
+    # as every other guide), and only before the footer when there is neither
     g = html.find('<section class="band gband">')
-    j = html.index("</section>", g) + len("</section>") if g >= 0 else html.index("<footer")
+    x = html.find('<section class="wrap band"><div class="explore">')
+    j = html.index("</section>", g) + len("</section>") if g >= 0 else x if x >= 0 else html.index("<footer")
     html = html[:j] + c + html[j:]
     html = html.replace("</body>", "<!--psx:js-->" + TRACK + "<!--/psx:js-->\n</body>", 1)
     for key in KEYS:

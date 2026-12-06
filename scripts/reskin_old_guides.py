@@ -11,6 +11,7 @@ Then run scripts/partner_cta_rollout.py --page=articles/x.html for the partner b
 import html, json, re, subprocess, sys
 from pathlib import Path
 from urllib.parse import quote
+import mobile_polish  # shared phone CSS block (scripts/mobile_polish.py)
 
 BASE = "ef8aefe"
 ROOT = Path(__file__).resolve().parents[1]
@@ -374,7 +375,7 @@ def convert(rel):
     page = f"""<!doctype html>
 <html lang="{lang}"><head>{head}
 {d["font"]}
-{d["style"].replace("</style>", EXTRA_CSS + "</style>")}
+{mobile_polish.BLOCK_RE.sub("", d["style"]).replace("</style>", EXTRA_CSS + mobile_polish.CSS + "\n</style>")}
 {"".join(ld)}
 </head><body>
 <div class="guide-progress" id="prog" aria-hidden="true"></div>

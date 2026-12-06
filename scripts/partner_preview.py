@@ -311,12 +311,16 @@ CSS = """/* Panamá Spot Partners callouts, v5. Built by scripts/partner_preview
 .ps-mb{padding:14px 18px 16px;display:grid;gap:2px}
 .ps-mb h4{margin:0 0 6px;font:550 23px/1.08 var(--serif);color:var(--ps-navy)}
 .ps-mr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--ps-ring);font-size:13.5px;color:var(--ps-soft)}
-.ps-mr b{font:700 18px/1 var(--sans);color:var(--ps-navy);filter:blur(5px);user-select:none}
+.ps-mr b{font:700 18px/1 var(--sans);color:var(--ps-navy);filter:blur(5px);user-select:none;white-space:nowrap;flex:none}
 .ps-mr.hl b{color:var(--ps-red)}
 .ps-mb .ps-mf{margin-top:8px;display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:var(--ps-paper);font:600 12.5px/1.35 var(--sans);color:var(--ps-navy)}
 .ps-mb .ps-mf::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ps-red);flex:none}
-@media (max-width:900px){.ps-closer{grid-template-columns:1fr}.ps-closer .ps-vis{min-height:500px;order:-1}.ps-mail{left:50%;transform:translate(-50%,-50%) rotate(-1.2deg)}}
+@media (max-width:900px){.ps-closer{grid-template-columns:minmax(0,1fr)}.ps-closer .ps-vis{min-height:500px;order:-1}.ps-mail{left:50%;transform:translate(-50%,-50%) rotate(-1.2deg)}}
 @media (max-width:640px){.ps-closer .ps-vis{min-height:480px}.ps-mail .ps-pm{right:-6px;top:-30px;width:96px}.ps-get li{font-size:16px}}
+/* Phones: the long CTA (Spanish above all) wraps inside the card instead of widening it */
+@media (max-width:640px){.ps-closer .ps-bd{padding:30px 22px 28px}.ps-closer .ps-t{font-size:clamp(34px,10vw,42px)}.ps-mail{width:min(340px,calc(100% - 36px))}
+ .ps-closer .ps-btn{white-space:normal;max-width:100%;font-size:15.5px;line-height:1.25;padding:8px 8px 8px 20px}.ps-closer .ps-btn i{flex:none}
+ .ps-btn{max-width:100%}.ps-btn i{flex:none}}
 """.replace("TOPO_BEIGE", topo("#ecebe7")).replace("TOPO_RED", topo("#ef4a51"))
 
 STICK_JS = """<script>(function(){if(window.__psStk)return;window.__psStk=1;
