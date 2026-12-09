@@ -37,3 +37,16 @@
   for = "/og-default.jpg"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Unlisted preview section (pages staged for owner review before they go live, see panamaspot-seo RUNBOOK).
+# Never indexed; robots.txt deliberately does NOT disallow it (a blocked URL could still be indexed without
+# Google ever seeing this noindex).
+[[headers]]
+  for = "/preview/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/preview"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
