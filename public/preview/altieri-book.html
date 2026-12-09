@@ -8,6 +8,8 @@
 <link href="/favicon.ico" rel="icon"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap">
 <style>
+/* same page-to-page fade as the guides; without it Chrome aborts the guide's transition and logs an error */
+@view-transition { navigation: auto; }
 :root{--star:#f8ca55;--ink:#171717;--brown:#825A24;--brown-d:#6a4819;--gold:#dcb36a;--tan:#f5eee3;--tan-d:#eadfcd;--line:#e4dacb;--mute:#7c7468}
 *{box-sizing:border-box}
 html,body{margin:0}
