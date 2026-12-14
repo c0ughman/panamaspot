@@ -1,6 +1,6 @@
 {
-"/images/boquete/boquete-cafeview.webp": {
-"w": 1536,
+"/images/boquete/boquete-clouds.webp": {
+"w": 960,
 "variants": [
 480
 ]
@@ -15,6 +15,13 @@
 "w": 1536,
 "variants": [
 480
+]
+},
+"/images/boquete/boquete-houseclouds.webp": {
+"w": 2048,
+"variants": [
+480,
+960
 ]
 },
 "/images/boquete/boquete-market.webp": {
@@ -37,12 +44,6 @@
 },
 "/images/boquete/boquete-town2.webp": {
 "w": 960,
-"variants": [
-480
-]
-},
-"/images/boquete/boquete-volcanview.webp": {
-"w": 1536,
 "variants": [
 480
 ]
@@ -173,7 +174,7 @@
 480
 ]
 },
-"/images/v2/boquete-cafeview-hero-960.webp": {
+"/images/v2/boquete-clouds-hero-960.webp": {
 "w": 960,
 "variants": [
 480

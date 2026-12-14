@@ -1796,7 +1796,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/grupo-disfrutando-de-aguas-rapidas-emocionantes-36791113-hero-960.webp",
   ],
   "/es/articles/cuanto-cuesta-boquete-presupuesto-semana": [
-    "https://panamaspot.com/images/v2/boquete-cafeview-hero-1280.webp",
+    "https://panamaspot.com/images/v2/boquete-clouds-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",

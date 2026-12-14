@@ -640,7 +640,7 @@ build_hub("articles/boquete", "boquete-hub.html", dict(dek="A cool, green coffee
              ("/images/v2/resplendent-quetzal-646deb1a-gallery.webp", "A resplendent quetzal, the bird most birders come to Boquete for."),
              ("/images/v2/red-coffee-cherries-at-peak-ripeness-35629753-wide.webp", "Red coffee cherries at peak ripeness on the slopes of Volcán Barú."),
              ("/images/boquete/boquete-rafting.webp", "Rafters in yellow boats on a river near Boquete."),
-             ("/images/boquete/boquete-volcanview.webp", "Volcán Barú seen through a balcony railing over misty forested hills."),
+             ("/images/boquete/boquete-clouds.webp", "A bank of cloud pours over forested ridgelines above a patchwork valley of farms and scattered rooftops."),
              ("/images/boquete/boquete-market.webp", "Fruit and vegetables for sale at a market stall in Boquete."),
              ("/images/v2/view-from-restaurant-covered-los-molinos-hero-1280.webp", "Storm light over the green canyons around Boquete.")]))
 build_hub("es/articles/el-valle-de-anton", "el-valle-hub-es.html", dict(dek="Un pueblo dentro de un volcán, a dos horas de la capital y más fresco que la costa.",
@@ -702,7 +702,7 @@ build_hub("es/articles/boquete", "boquete-hub-es.html", dict(dek="Un pueblo cafe
              ("/images/v2/resplendent-quetzal-646deb1a-gallery.webp", "Un quetzal, el ave por la que vienen casi todos los observadores a Boquete."),
              ("/images/v2/red-coffee-cherries-at-peak-ripeness-35629753-wide.webp", "Granos de café rojos y maduros en las faldas del Volcán Barú."),
              ("/images/boquete/boquete-rafting.webp", "Balsas amarillas en un río cerca de Boquete."),
-             ("/images/boquete/boquete-volcanview.webp", "El volcán Barú visto a través de la baranda de un balcón sobre cerros boscosos con neblina."),
+             ("/images/boquete/boquete-clouds.webp", "Nubes bajas cubren las crestas boscosas de las montañas sobre un valle verde de cultivos y edificaciones dispersas."),
              ("/images/boquete/boquete-market.webp", "Frutas y verduras en un puesto del mercado de Boquete."),
              ("/images/v2/view-from-restaurant-covered-los-molinos-hero-1280.webp", "Luz de tormenta sobre los cañones verdes de Boquete.")]))
 build_hub("articles/el-valle-de-anton", "el-valle-hub.html", dict(dek="A town inside a volcano, two hours from Panama City and cooler than the coast.",
