@@ -106,8 +106,6 @@ PLAN = {
       "A café counter built along the window, looking out over the coffee slopes"),
   (3, "/images/boquete/boquete-cloudforest.webp",
       "Cloud forest on the upper slopes, where the birding lodges sit"),
-  (4, "/images/boquete/boquete-cabins.webp",
-      "Timber A-frame cabins set back behind hydrangeas on the hillside"),
   (5, "/images/boquete/boquete-houseclouds.webp",
       "Mist rolling down the ridge behind a house on the valley edge"),
   (6, "/images/boquete/boquete-street-peak.webp",
@@ -136,8 +134,6 @@ PLAN = {
  "place": [
   (0, "/images/boquete/boquete-street-peak.webp",
       "Una calle de Boquete bajo el cerro, con los cultivos en la ladera"),
-  (2, "/images/boquete/boquete-cabins.webp",
-      "Cabañas de madera en la ladera, una de las categorías de hospedaje"),
   (3, "/images/boquete/boquete-food.webp",
       "Carne guisada con puré y plátano frito en un restaurante de Boquete"),
   (4, "/images/boquete/boquete-zipline-rider.webp",
