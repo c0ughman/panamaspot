@@ -1432,7 +1432,7 @@ ICON_NOSELL = '<circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/>'
 ICON_CHART = '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>'
 ICON_AD = '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15l2.5-6 2.5 6M7.8 13h3.4M15 9v6h1.5a2.5 2.5 0 0 0 0-6Z"/>'
 ICON_MAIL = '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'
-PV_UPDATED = ("2026-11-08", "8 November 2026")
+PV_UPDATED = ("2026-12-15", "15 December 2026")
 
 def privacy_body(lang, mail, contact_url):
     if lang == "en":
@@ -1446,6 +1446,8 @@ def privacy_body(lang, mail, contact_url):
 <p>Some of our pages are advertised on Google. When you click one of those ads, the link carries a click identifier. On a few pages about our local partners, the Google Ads conversion tag records whether someone who arrived from an ad then tapped the button to contact the partner on WhatsApp. This tells us whether the ad worked; it does not tell us who you are or what you wrote.</p>
 <h3>When you email us</h3>
 <p>If you write to us, we receive your email address, your name if you include it, and whatever is in your message.</p>
+<h3>When you book a partner's tour</h3>
+<p>When you book a partner's tour through our site, we save your email and booking details to keep track of bookings.</p>
 <h3>To run the site</h3>
 <p>Our hosting provider processes technical information, such as your IP address and browser type, to deliver pages and protect the site from abuse. Some pages load fonts from Google Fonts, which means your browser connects to Google's servers to fetch them.</p>
 <p>We don't have accounts, comment forms or payments, so we don't collect passwords or payment details.</p></section>
@@ -1455,7 +1457,7 @@ def privacy_body(lang, mail, contact_url):
 <li>To measure whether our ads bring readers and lead to enquiries.</li>
 <li>To reply to your messages and fix mistakes you report.</li>
 <li>To keep the site secure and working.</li></ul>
-<p>We don't sell or rent personal information, and we don't share it with our partners.</p></section>
+<p>We don't sell or rent personal information.</p></section>
 
 <section id="cookies"><h2>Cookies</h2>
 <p>Cookies are small files your browser stores. These are the ones set on panamaspot.com:</p>
@@ -1502,6 +1504,8 @@ def privacy_body(lang, mail, contact_url):
 <p>Algunas de nuestras páginas se anuncian en Google. Cuando haces clic en uno de esos anuncios, el enlace lleva un identificador de clic. En unas pocas páginas sobre nuestros socios locales, la etiqueta de conversión de Google Ads registra si alguien que llegó desde un anuncio tocó después el botón para contactar al socio por WhatsApp. Eso nos dice si el anuncio funcionó; no nos dice quién eres ni qué escribiste.</p>
 <h3>Cuando nos escribes</h3>
 <p>Si nos escribes, recibimos tu dirección de correo, tu nombre si lo incluyes y el contenido de tu mensaje.</p>
+<h3>Cuando reservas el tour de un socio</h3>
+<p>Cuando reservas el tour de un socio a través de nuestro sitio, guardamos tu correo y los datos de tu reserva para llevar el control de las reservas.</p>
 <h3>Para que el sitio funcione</h3>
 <p>Nuestro proveedor de alojamiento procesa datos técnicos, como tu dirección IP y el tipo de navegador, para entregar las páginas y proteger el sitio contra abusos. Algunas páginas cargan fuentes desde Google Fonts, lo que significa que tu navegador se conecta a los servidores de Google para descargarlas.</p>
 <p>No tenemos cuentas de usuario, formularios de comentarios ni pagos, así que no recopilamos contraseñas ni datos de pago.</p></section>
@@ -1511,7 +1515,7 @@ def privacy_body(lang, mail, contact_url):
 <li>Para medir si nuestros anuncios atraen lectores y generan consultas.</li>
 <li>Para responder tus mensajes y corregir los errores que nos reportas.</li>
 <li>Para mantener el sitio seguro y funcionando.</li></ul>
-<p>No vendemos ni alquilamos información personal, y no la compartimos con nuestros socios.</p></section>
+<p>No vendemos ni alquilamos información personal.</p></section>
 
 <section id="cookies"><h2>Cookies</h2>
 <p>Las cookies son pequeños archivos que guarda tu navegador. Estas son las que se usan en panamaspot.com:</p>

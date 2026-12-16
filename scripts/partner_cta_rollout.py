@@ -5,6 +5,8 @@ partner boxes in the same four places on every guide that uses the V2 template:
   banner (end of section 1), offer (end of section 3), rail (under "Need to know", trimmed to 3 bullets),
   closer (after the photo gallery; with no gallery, just above "Keep exploring"; else before the footer).
   So the closer always sits above "Keep exploring", on every guide.
+Boquete guides (by breadcrumb) carry the sponsor Altieri Specialty Coffee instead: design/partner-cta/altieri_preview.py,
+linking to the booking page /book/altieri or /es/reservar/altieri (design/partner-cta/altieri_book.py). See ALTIERI_ON.
 English guides link to /partners, Spanish guides get the Spanish boxes and link to /es/partners.
 The box markup comes from scripts/partner_preview.py (blocks(), the approved copy and photos), so the
 live boxes are exactly the ones approved in the previews.
@@ -31,6 +33,13 @@ _spec = importlib.util.spec_from_file_location("partner_preview", ROOT / "script
 PP = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(PP)
 
+# Sponsor: Altieri Specialty Coffee has every Boquete guide (free month from 2026-12-16). Set to False and run again
+# to put our own partner boxes back.
+ALTIERI_ON = True
+_spec = importlib.util.spec_from_file_location("altieri_preview", ROOT / "design/partner-cta/altieri_preview.py")
+AL = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(AL)
+
 KNOW_MAX = 3   # "Need to know" keeps 3 bullets on every guide so the box sits high (owner, 2026-12-03)
 KEYS = ("banner", "offer", "rail", "closer")
 
@@ -47,6 +56,22 @@ CSS_TAG = ('<link rel="stylesheet" href="' + CSS_HREF + '" media="print" onload=
 TRACK = ('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".psx a[href]");'
          'if(!a||typeof gtag!=="function")return;var x=a.closest(".psx"),m=x&&x.className.match(/ps-(banner|offer|rail|closer)/);'
          'gtag("event","partner_cta_click",{placement:m?m[1]:"",page_lang:document.documentElement.lang||"",link_url:a.href,transport_type:"beacon"})});</script>')
+
+
+# Altieri's stylesheet and fonts, also non-blocking, on top of ours (the .psx base rules are shared)
+AL_FONTS = "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+AL_CSS_TAG = CSS_TAG + "".join(
+    f'<link rel="stylesheet" href="{h}" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="{h}"></noscript>'
+    for h in ("/css/altieri-cta.css", AL_FONTS))
+AL_TRACK = ('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href$=\\"/altieri\\"]");'
+            'if(!a||typeof gtag!=="function")return;var x=a.closest(".al"),m=x&&x.className.match(/al-(banner|offer|rail|closer)/);'
+            'gtag("event","altieri_cta_click",{placement:m?m[1]:"text",page_lang:document.documentElement.lang||"",link_url:a.href,transport_type:"beacon"})});</script>')
+
+
+def sponsor(html):
+    """'altieri' for a guide filed under Boquete in its breadcrumb, else None (our own partner boxes)."""
+    m = re.search(r'<nav class="crumbs"[^>]*>(.*?)</nav>', html, re.S)
+    return "altieri" if ALTIERI_ON and m and re.search(r'href="(?:/es)?/articles/boquete"', m[1]) else None
 
 
 def pages():
@@ -66,8 +91,9 @@ def strip(html, pairs):
 
 def apply(html, lang):
     html = strip(strip(html, EVX), PSX)
-    b, o, r, c = PP.blocks(PP.GENERIC if lang == "en" else PP.GENERIC_ES, lang)
-    html = html.replace("</head>", "<!--psx:css-->" + CSS_TAG + "<!--/psx:css-->\n</head>", 1)
+    al = sponsor(html) == "altieri"
+    b, o, r, c = AL.rollout_blocks(lang) if al else PP.blocks(PP.GENERIC if lang == "en" else PP.GENERIC_ES, lang)
+    html = html.replace("</head>", "<!--psx:css-->" + (AL_CSS_TAG if al else CSS_TAG) + "<!--/psx:css-->\n</head>", 1)
     starts = [m.start() for m in re.finditer(r'<section class="sec"', html)]
     if len(starts) < 4:
         raise ValueError("fewer than 4 sections")
@@ -88,7 +114,7 @@ def apply(html, lang):
     x = html.find('<section class="wrap band"><div class="explore">')
     j = html.index("</section>", g) + len("</section>") if g >= 0 else x if x >= 0 else html.index("<footer")
     html = html[:j] + c + html[j:]
-    html = html.replace("</body>", "<!--psx:js-->" + TRACK + "<!--/psx:js-->\n</body>", 1)
+    html = html.replace("</body>", "<!--psx:js-->" + (AL.JS + AL_TRACK if al else TRACK) + "<!--/psx:js-->\n</body>", 1)
     for key in KEYS:
         assert html.count(f"<!--psx:{key}-->") == 1, key
     # no E-Valley box, stylesheet or tracking left (E-Valley named in the article text or sources is editorial, not a box)
