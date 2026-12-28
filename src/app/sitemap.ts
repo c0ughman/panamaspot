@@ -1314,7 +1314,7 @@ function entries(): MetadataRoute.Sitemap {
         "es/articles/miradores-el-valle-de-anton",
         "https://panamaspot.com/images/social/miradores-el-valle-de-anton-share.jpg",
       ),
-      lastModified: new Date("2026-11-12"),
+      lastModified: new Date("2026-12-28"),
     },
     {
       ...guide(
