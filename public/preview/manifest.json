@@ -1,3 +1,304 @@
 {
- "pages": []
+ "pages": [
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht05",
+   "title": "Bocas del Toro private boat and catamaran charters: day, sunset and multi-day options",
+   "language": "en",
+   "keyword": "catamaran bocas del toro",
+   "live_path": "/articles/bocas-del-toro-private-boat-catamaran-charters",
+   "preview_path": "/preview/articles/bocas-del-toro-private-boat-catamaran-charters",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is08",
+   "title": "Long-stay Boquete itineraries: how to spend 10, 20, 30 or 60 days in Panama's highlands",
+   "language": "en",
+   "keyword": "boquete itinerary",
+   "live_path": "/articles/boquete-long-stay-itineraries-10-30-60-days",
+   "preview_path": "/preview/articles/boquete-long-stay-itineraries-10-30-60-days",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht02",
+   "title": "Coiba Island tours from Santa Catalina: snorkel day trips, multi-day options and prices",
+   "language": "en",
+   "keyword": "coiba national park tour",
+   "live_path": "/articles/coiba-island-tours-from-santa-catalina",
+   "preview_path": "/preview/articles/coiba-island-tours-from-santa-catalina",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is04",
+   "title": "Hacienda Mamecillo and Jaramillo in Boquete: waterfalls, hills and how to get there",
+   "language": "en",
+   "keyword": "hacienda mamecillo boquete",
+   "live_path": "/articles/hacienda-mamecillo-jaramillo-boquete-guide",
+   "preview_path": "/preview/articles/hacienda-mamecillo-jaramillo-boquete-guide",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht15",
+   "title": "Isla Palenque and the Gulf of Chiriquí: boat trips, day passes and island lodges compared",
+   "language": "en",
+   "keyword": "isla palenque",
+   "live_path": "/articles/isla-palenque-gulf-of-chiriqui-boat-trips-lodges",
+   "preview_path": "/preview/articles/isla-palenque-gulf-of-chiriqui-boat-trips-lodges",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht09",
+   "title": "Offshore fishing charters on Panama's Pacific: Hannibal Bank, Coiba and Piñas Bay compared",
+   "language": "en",
+   "keyword": "panama fishing charter",
+   "live_path": "/articles/offshore-fishing-charters-panama-pacific",
+   "preview_path": "/preview/articles/offshore-fishing-charters-panama-pacific",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht13",
+   "title": "Panama birding tours: multi-day packages, specialist guides and lodges compared",
+   "language": "en",
+   "keyword": "birding tour panama",
+   "live_path": "/articles/panama-birding-tours-packages-guides-lodges",
+   "preview_path": "/preview/articles/panama-birding-tours-packages-guides-lodges",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht03",
+   "title": "Panama liveaboards: Coiba and Pacific dive cruises compared by boat, season and price",
+   "language": "en",
+   "keyword": "coiba liveaboard",
+   "live_path": "/articles/panama-liveaboards-coiba-pacific-dive-cruises",
+   "preview_path": "/preview/articles/panama-liveaboards-coiba-pacific-dive-cruises",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht07",
+   "title": "Peacock bass fishing in Panama: Gatún Lake guides, seasons and trip prices",
+   "language": "en",
+   "keyword": "peacock bass fishing panama",
+   "live_path": "/articles/peacock-bass-fishing-gatun-lake-panama",
+   "preview_path": "/preview/articles/peacock-bass-fishing-gatun-lake-panama",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht19",
+   "title": "Private tours in Panama City and the Canal: guides, drivers and prices compared",
+   "language": "en",
+   "keyword": "private tour panama city",
+   "live_path": "/articles/private-tours-panama-city-canal-guides-drivers",
+   "preview_path": "/preview/articles/private-tours-panama-city-canal-guides-drivers",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht18",
+   "title": "Volcán Barú guided tours and 4x4 trips from Boquete: formats, inclusions and prices",
+   "language": "en",
+   "keyword": "volcan baru guided tour",
+   "live_path": "/articles/volcan-baru-guided-tours-4x4-from-boquete",
+   "preview_path": "/preview/articles/volcan-baru-guided-tours-4x4-from-boquete",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht12",
+   "title": "Whale watching in Panama: tours, July–October season and prices by region",
+   "language": "en",
+   "keyword": "whale watching panama",
+   "live_path": "/articles/whale-watching-in-panama-tours-season-prices",
+   "preview_path": "/preview/articles/whale-watching-in-panama-tours-season-prices",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht06",
+   "title": "Alquiler de bote privado y catamarán en Bocas del Toro: opciones por día, atardecer y varios días",
+   "language": "es",
+   "keyword": "catamaran bocas del toro",
+   "live_path": "/es/articles/alquiler-bote-privado-catamaran-bocas-del-toro",
+   "preview_path": "/preview/es/articles/alquiler-bote-privado-catamaran-bocas-del-toro",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht11",
+   "title": "Avistamiento de ballenas en Panamá: tours, temporada y precios en Las Perlas, Pedasí y Coiba",
+   "language": "es",
+   "keyword": "avistamiento de ballenas panama",
+   "live_path": "/es/articles/avistamiento-de-ballenas-en-panama",
+   "preview_path": "/preview/es/articles/avistamiento-de-ballenas-en-panama",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is06",
+   "title": "Cascadas de Bajo Chorro en Boquete (Los Naranjos): ubicación, rutas y cómo llegar",
+   "language": "es",
+   "keyword": "bajo chorro boquete",
+   "live_path": "/es/articles/cascadas-de-bajo-chorro-boquete-los-naranjos",
+   "preview_path": "/preview/es/articles/cascadas-de-bajo-chorro-boquete-los-naranjos",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is05",
+   "title": "Senderos y cascadas de Horqueta en Boquete (Los Naranjos): rutas, quebradas y acceso",
+   "language": "es",
+   "keyword": "horqueta boquete panama",
+   "live_path": "/es/articles/cascadas-y-senderos-de-horqueta-boquete",
+   "preview_path": "/preview/es/articles/cascadas-y-senderos-de-horqueta-boquete",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is09",
+   "title": "Corregimientos y comunidades de Boquete: guía geográfica de sus 6 divisiones",
+   "language": "es",
+   "keyword": "corregimientos de boquete",
+   "live_path": "/es/articles/corregimientos-y-comunidades-de-boquete-guia",
+   "preview_path": "/preview/es/articles/corregimientos-y-comunidades-de-boquete-guia",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht04",
+   "title": "Cruceros de buceo (liveaboard) en Coiba y el Pacífico de Panamá: barcos, temporadas y precios",
+   "language": "es",
+   "keyword": "liveaboard coiba panama",
+   "live_path": "/es/articles/cruceros-de-buceo-liveaboard-coiba-panama",
+   "preview_path": "/preview/es/articles/cruceros-de-buceo-liveaboard-coiba-panama",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is03",
+   "title": "Ecoparque Cerro La Cruz en Boquete: cómo llegar, precios, miradores y qué ver",
+   "language": "es",
+   "keyword": "ecoparque cerro la cruz boquete",
+   "live_path": "/es/articles/ecoparque-cerro-la-cruz-boquete-guia",
+   "preview_path": "/preview/es/articles/ecoparque-cerro-la-cruz-boquete-guia",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht16",
+   "title": "Isla Palenque y el Golfo de Chiriquí: tours en bote, islas y lodges comparados",
+   "language": "es",
+   "keyword": "isla palenque panama",
+   "live_path": "/es/articles/isla-palenque-golfo-de-chiriqui-tours-hospedaje",
+   "preview_path": "/preview/es/articles/isla-palenque-golfo-de-chiriqui-tours-hospedaje",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht08",
+   "title": "Pesca de sargento en el Lago Gatún, Panamá: guías, temporadas y precios por bote",
+   "language": "es",
+   "keyword": "pesca en el lago gatun panama",
+   "live_path": "/es/articles/pesca-de-sargento-lago-gatun-panama",
+   "preview_path": "/preview/es/articles/pesca-de-sargento-lago-gatun-panama",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht10",
+   "title": "Pesca de altura en el Pacífico de Panamá: Banco Hannibal, Coiba y Bahía Piñas comparados",
+   "language": "es",
+   "keyword": "pesca en coiba",
+   "live_path": "/es/articles/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank",
+   "preview_path": "/preview/es/articles/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is10",
+   "title": "Ríos y quebradas de Boquete: guía geográfica de la cuenca del Río Caldera y sus afluentes",
+   "language": "es",
+   "keyword": "rio caldera boquete",
+   "live_path": "/es/articles/rios-y-quebradas-de-boquete-guia-geografica",
+   "preview_path": "/preview/es/articles/rios-y-quebradas-de-boquete-guia-geografica",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is01",
+   "title": "Sendero La Culebra en Boquete: ruta desde Bajo Boquete, cascadas y guía práctica",
+   "language": "es",
+   "keyword": "sendero la culebra boquete",
+   "live_path": "/es/articles/sendero-la-culebra-boquete-cascadas",
+   "preview_path": "/preview/es/articles/sendero-la-culebra-boquete-cascadas",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is07",
+   "title": "Senderos poco conocidos y cascadas escondidas en Boquete: guía fuera de las rutas clásicas",
+   "language": "es",
+   "keyword": "senderos poco conocidos boquete",
+   "live_path": "/es/articles/senderos-poco-conocidos-boquete-cascadas",
+   "preview_path": "/preview/es/articles/senderos-poco-conocidos-boquete-cascadas",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht17",
+   "title": "Tour al Volcán Barú desde Boquete: guías, 4x4 al amanecer y precios comparados",
+   "language": "es",
+   "keyword": "tour volcan baru",
+   "live_path": "/es/articles/tour-al-volcan-baru-guias-4x4-precios",
+   "preview_path": "/preview/es/articles/tour-al-volcan-baru-guias-4x4-precios",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht01",
+   "title": "Tour a la Isla Coiba desde Santa Catalina: operadores, snorkel, excursiones de varios días y precios",
+   "language": "es",
+   "keyword": "isla coiba tour",
+   "live_path": "/es/articles/tour-isla-coiba-desde-santa-catalina",
+   "preview_path": "/preview/es/articles/tour-isla-coiba-desde-santa-catalina",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht14",
+   "title": "Tours de avistamiento de aves en Panamá: paquetes de varios días, guías y lodges comparados",
+   "language": "es",
+   "keyword": "tours de avistamiento de aves en panama",
+   "live_path": "/es/articles/tours-de-avistamiento-de-aves-en-panama-paquetes",
+   "preview_path": "/preview/es/articles/tours-de-avistamiento-de-aves-en-panama-paquetes",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "ht20",
+   "title": "Tours privados en Ciudad de Panamá y el Canal: guías, formatos y precios comparados",
+   "language": "es",
+   "keyword": "tour privado ciudad de panama",
+   "live_path": "/es/articles/tours-privados-ciudad-de-panama-canal-guias",
+   "preview_path": "/preview/es/articles/tours-privados-ciudad-de-panama-canal-guias",
+   "staged": "2026-12-28"
+  },
+  {
+   "batch": "2027-01-preview30",
+   "id": "is02",
+   "title": "Vintage Café Boquete y sus fincas asociadas: historia, café Geisha y cómo visitarlo",
+   "language": "es",
+   "keyword": "vintage cafe boquete",
+   "live_path": "/es/articles/vintage-cafe-boquete-fincas-de-cafe",
+   "preview_path": "/preview/es/articles/vintage-cafe-boquete-fincas-de-cafe",
+   "staged": "2026-12-28"
+  }
+ ]
 }
