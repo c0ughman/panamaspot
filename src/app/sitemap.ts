@@ -1372,6 +1372,236 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2026-12-06"),
     },
+    {
+      ...guide(
+        "es/articles/sendero-la-culebra-boquete-cascadas",
+        "https://panamaspot.com/images/social/sendero-la-culebra-boquete-cascadas-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/vintage-cafe-boquete-fincas-de-cafe",
+        "https://panamaspot.com/images/social/vintage-cafe-boquete-fincas-de-cafe-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/ecoparque-cerro-la-cruz-boquete-guia",
+        "https://panamaspot.com/images/social/ecoparque-cerro-la-cruz-boquete-guia-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/hacienda-mamecillo-jaramillo-boquete-guide",
+        "https://panamaspot.com/images/social/hacienda-mamecillo-jaramillo-boquete-guide-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/cascadas-y-senderos-de-horqueta-boquete",
+        "https://panamaspot.com/images/social/cascadas-y-senderos-de-horqueta-boquete-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/cascadas-de-bajo-chorro-boquete-los-naranjos",
+        "https://panamaspot.com/images/social/cascadas-de-bajo-chorro-boquete-los-naranjos-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/senderos-poco-conocidos-boquete-cascadas",
+        "https://panamaspot.com/images/social/senderos-poco-conocidos-boquete-cascadas-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/boquete-long-stay-itineraries-10-30-60-days",
+        "https://panamaspot.com/images/social/boquete-long-stay-itineraries-10-30-60-days-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/corregimientos-y-comunidades-de-boquete-guia",
+        "https://panamaspot.com/images/social/corregimientos-y-comunidades-de-boquete-guia-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/rios-y-quebradas-de-boquete-guia-geografica",
+        "https://panamaspot.com/images/social/rios-y-quebradas-de-boquete-guia-geografica-share.jpg",
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/tour-isla-coiba-desde-santa-catalina",
+        "https://panamaspot.com/images/social/tour-isla-coiba-desde-santa-catalina-share.jpg",
+      { en: "articles/coiba-island-tours-from-santa-catalina", es: "es/articles/tour-isla-coiba-desde-santa-catalina" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/coiba-island-tours-from-santa-catalina",
+        "https://panamaspot.com/images/social/coiba-island-tours-from-santa-catalina-share.jpg",
+      { en: "articles/coiba-island-tours-from-santa-catalina", es: "es/articles/tour-isla-coiba-desde-santa-catalina" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/panama-liveaboards-coiba-pacific-dive-cruises",
+        "https://panamaspot.com/images/social/panama-liveaboards-coiba-pacific-dive-cruises-share.jpg",
+      { en: "articles/panama-liveaboards-coiba-pacific-dive-cruises", es: "es/articles/cruceros-de-buceo-liveaboard-coiba-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/cruceros-de-buceo-liveaboard-coiba-panama",
+        "https://panamaspot.com/images/social/cruceros-de-buceo-liveaboard-coiba-panama-share.jpg",
+      { en: "articles/panama-liveaboards-coiba-pacific-dive-cruises", es: "es/articles/cruceros-de-buceo-liveaboard-coiba-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/bocas-del-toro-private-boat-catamaran-charters",
+        "https://panamaspot.com/images/social/bocas-del-toro-private-boat-catamaran-charters-share.jpg",
+      { en: "articles/bocas-del-toro-private-boat-catamaran-charters", es: "es/articles/alquiler-bote-privado-catamaran-bocas-del-toro" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/alquiler-bote-privado-catamaran-bocas-del-toro",
+        "https://panamaspot.com/images/social/alquiler-bote-privado-catamaran-bocas-del-toro-share.jpg",
+      { en: "articles/bocas-del-toro-private-boat-catamaran-charters", es: "es/articles/alquiler-bote-privado-catamaran-bocas-del-toro" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/peacock-bass-fishing-gatun-lake-panama",
+        "https://panamaspot.com/images/social/peacock-bass-fishing-gatun-lake-panama-share.jpg",
+      { en: "articles/peacock-bass-fishing-gatun-lake-panama", es: "es/articles/pesca-de-sargento-lago-gatun-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/pesca-de-sargento-lago-gatun-panama",
+        "https://panamaspot.com/images/social/pesca-de-sargento-lago-gatun-panama-share.jpg",
+      { en: "articles/peacock-bass-fishing-gatun-lake-panama", es: "es/articles/pesca-de-sargento-lago-gatun-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/offshore-fishing-charters-panama-pacific",
+        "https://panamaspot.com/images/social/offshore-fishing-charters-panama-pacific-share.jpg",
+      { en: "articles/offshore-fishing-charters-panama-pacific", es: "es/articles/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank",
+        "https://panamaspot.com/images/social/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank-share.jpg",
+      { en: "articles/offshore-fishing-charters-panama-pacific", es: "es/articles/pesca-deportiva-altura-pacifico-panama-coiba-hannibal-bank" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/avistamiento-de-ballenas-en-panama",
+        "https://panamaspot.com/images/social/avistamiento-de-ballenas-en-panama-share.jpg",
+      { en: "articles/whale-watching-in-panama-tours-season-prices", es: "es/articles/avistamiento-de-ballenas-en-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/whale-watching-in-panama-tours-season-prices",
+        "https://panamaspot.com/images/social/whale-watching-in-panama-tours-season-prices-share.jpg",
+      { en: "articles/whale-watching-in-panama-tours-season-prices", es: "es/articles/avistamiento-de-ballenas-en-panama" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/panama-birding-tours-packages-guides-lodges",
+        "https://panamaspot.com/images/social/panama-birding-tours-packages-guides-lodges-share.jpg",
+      { en: "articles/panama-birding-tours-packages-guides-lodges", es: "es/articles/tours-de-avistamiento-de-aves-en-panama-paquetes" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/tours-de-avistamiento-de-aves-en-panama-paquetes",
+        "https://panamaspot.com/images/social/tours-de-avistamiento-de-aves-en-panama-paquetes-share.jpg",
+      { en: "articles/panama-birding-tours-packages-guides-lodges", es: "es/articles/tours-de-avistamiento-de-aves-en-panama-paquetes" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/isla-palenque-gulf-of-chiriqui-boat-trips-lodges",
+        "https://panamaspot.com/images/social/isla-palenque-gulf-of-chiriqui-boat-trips-lodges-share.jpg",
+      { en: "articles/isla-palenque-gulf-of-chiriqui-boat-trips-lodges", es: "es/articles/isla-palenque-golfo-de-chiriqui-tours-hospedaje" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/isla-palenque-golfo-de-chiriqui-tours-hospedaje",
+        "https://panamaspot.com/images/social/isla-palenque-golfo-de-chiriqui-tours-hospedaje-share.jpg",
+      { en: "articles/isla-palenque-gulf-of-chiriqui-boat-trips-lodges", es: "es/articles/isla-palenque-golfo-de-chiriqui-tours-hospedaje" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/tour-al-volcan-baru-guias-4x4-precios",
+        "https://panamaspot.com/images/social/tour-al-volcan-baru-guias-4x4-precios-share.jpg",
+      { en: "articles/volcan-baru-guided-tours-4x4-from-boquete", es: "es/articles/tour-al-volcan-baru-guias-4x4-precios" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/volcan-baru-guided-tours-4x4-from-boquete",
+        "https://panamaspot.com/images/social/volcan-baru-guided-tours-4x4-from-boquete-share.jpg",
+      { en: "articles/volcan-baru-guided-tours-4x4-from-boquete", es: "es/articles/tour-al-volcan-baru-guias-4x4-precios" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "articles/private-tours-panama-city-canal-guides-drivers",
+        "https://panamaspot.com/images/social/private-tours-panama-city-canal-guides-drivers-share.jpg",
+      { en: "articles/private-tours-panama-city-canal-guides-drivers", es: "es/articles/tours-privados-ciudad-de-panama-canal-guias" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
+    {
+      ...guide(
+        "es/articles/tours-privados-ciudad-de-panama-canal-guias",
+        "https://panamaspot.com/images/social/tours-privados-ciudad-de-panama-canal-guias-share.jpg",
+      { en: "articles/private-tours-panama-city-canal-guides-drivers", es: "es/articles/tours-privados-ciudad-de-panama-canal-guias" },
+      ),
+      lastModified: new Date("2026-12-29"),
+    },
     // ── /PS-V2 guides ──
   ];
 }
