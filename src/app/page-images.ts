@@ -340,7 +340,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/casco-viejo-hotels-by-budget": [
-    "https://panamaspot.com/images/v2/plaza-herrera-in-casco-viejo-522c2d68-hero-1280.webp",
+    "https://panamaspot.com/images/v2/the-metropolitan-cathedral-with-its-white-6fffabb6-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -648,7 +648,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/flights-to-san-blas-from-albrook": [
-    "https://panamaspot.com/images/v2/air-panama-turboprops-at-albrook-66997ac1-hero-1280.webp",
+    "https://panamaspot.com/images/v2/aerial-view-of-the-densely-built-3c472a8e-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -830,7 +830,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/luxury-hotels-panama-city-panama": [
-    "https://panamaspot.com/images/v2/vista-al-atardecer-desde-el-sofitel-a224091e-hero-1280.webp",
+    "https://panamaspot.com/images/v2/night-view-of-panama-city-high-d26276e1-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -1096,7 +1096,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/pearl-islands-yacht-charter": [
-    "https://panamaspot.com/images/v2/playa-blanca-saboga-hero-1280.webp",
+    "https://panamaspot.com/images/v2/aerial-view-of-contadora-island-s-5dabeec9-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -1180,7 +1180,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/private-charter-flights-panama": [
-    "https://panamaspot.com/images/v2/air-panama-fokker-70-registered-hp-e87ac98c-hero-1280.webp",
+    "https://panamaspot.com/images/v2/wooden-sailing-canoe-with-white-and-8124ecbd-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -1614,7 +1614,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/clusters-of-ripe-red-coffee-cherries-14776857-hero-960.webp",
   ],
   "/articles/yacht-charter-panama-bareboat-vs-crewed": [
-    "https://panamaspot.com/images/v2/yates-de-motor-amarrados-en-la-c220e76c-hero-1280.webp",
+    "https://panamaspot.com/images/v2/a-leaning-coconut-palm-over-a-7165fab8-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
@@ -2888,7 +2888,7 @@ export const pageImages: Record<string, string[]> = {
     "https://panamaspot.com/images/v2/grupo-disfrutando-de-aguas-rapidas-emocionantes-36791113-hero-960.webp",
   ],
   "/es/articles/vuelo-a-contadora-avioneta-albrook": [
-    "https://panamaspot.com/images/v2/air-panama-fokker-70-registered-hp-e87ac98c-hero-1280.webp",
+    "https://panamaspot.com/images/v2/vista-aerea-de-una-isla-boscosa-c3db9884-hero-1280.webp",
     "https://panamaspot.com/images/v2/the-skyline-of-panama-city-s-17477516-card.webp",
     "https://panamaspot.com/images/v2/boquete-hills-card.webp",
     "https://panamaspot.com/images/v2/the-flat-floor-of-the-el-f491c24a-hero-960.webp",
