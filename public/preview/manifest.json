@@ -1,3 +1,124 @@
 {
- "pages": []
+ "pages": [
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls09",
+   "title": "Best Hotels in Boquete, Panama: Top Picks Compared",
+   "language": "en",
+   "keyword": "best hotels in Boquete",
+   "live_path": "/articles/best-hotels-in-boquete-panama",
+   "preview_path": "/preview/articles/best-hotels-in-boquete-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls02",
+   "title": "Canopy and Zipline in El Valle de Antón: Prices and What to Expect",
+   "language": "en",
+   "keyword": "canopy El Valle de Antón",
+   "live_path": "/articles/canopy-zipline-el-valle-de-anton",
+   "preview_path": "/preview/articles/canopy-zipline-el-valle-de-anton",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls03",
+   "title": "El Valle de Antón Day Tour from Panama City: Guided Tours Compared",
+   "language": "en",
+   "keyword": "El Valle de Antón tour from Panama City",
+   "live_path": "/articles/el-valle-de-anton-day-tour-from-panama-city",
+   "preview_path": "/preview/articles/el-valle-de-anton-day-tour-from-panama-city",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls12",
+   "title": "Finca Dos Jefes Coffee Tour in Boquete: Visit, Tasting and Prices",
+   "language": "en",
+   "keyword": "Finca Dos Jefes",
+   "live_path": "/articles/finca-dos-jefes-coffee-tour-boquete",
+   "preview_path": "/preview/articles/finca-dos-jefes-coffee-tour-boquete",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls10",
+   "title": "Hotels in Boquete, Panama: Boutique, Coffee Estate and Town Hotels",
+   "language": "en",
+   "keyword": "hotels in Boquete Panama",
+   "live_path": "/articles/hotels-in-boquete-panama",
+   "preview_path": "/preview/articles/hotels-in-boquete-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls13",
+   "title": "Kotowa Coffee Tour in Boquete: The Farm, Tastings and Geisha",
+   "language": "en",
+   "keyword": "Kotowa coffee tour",
+   "live_path": "/articles/kotowa-coffee-tour-boquete",
+   "preview_path": "/preview/articles/kotowa-coffee-tour-boquete",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls06",
+   "title": "White Water Rafting in Boquete, Panama: Chiriquí River Tours and Prices",
+   "language": "en",
+   "keyword": "rafting Boquete Panama",
+   "live_path": "/articles/white-water-rafting-boquete-panama",
+   "preview_path": "/preview/articles/white-water-rafting-boquete-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls08",
+   "title": "Zipline and Horseback Riding in Boquete: Adventure Tours Beyond Rafting",
+   "language": "en",
+   "keyword": "zipline Boquete",
+   "live_path": "/articles/zipline-horseback-riding-boquete-panama",
+   "preview_path": "/preview/articles/zipline-horseback-riding-boquete-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls04",
+   "title": "Cabalgatas en El Valle de Antón: rutas a caballo, precios y dónde reservar",
+   "language": "es",
+   "keyword": "cabalgatas El Valle de Antón",
+   "live_path": "/es/articles/cabalgatas-el-valle-de-anton-rutas-precios",
+   "preview_path": "/preview/es/articles/cabalgatas-el-valle-de-anton-rutas-precios",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls11",
+   "title": "Hoteles en Boquete: los mejores hoteles y hoteles boutique",
+   "language": "es",
+   "keyword": "hoteles en Boquete",
+   "live_path": "/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
+   "preview_path": "/preview/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls07",
+   "title": "Río Chiriquí y Río Chiriquí Viejo: rafting, niveles y qué hacer en cada río",
+   "language": "es",
+   "keyword": "Río Chiriquí Viejo",
+   "live_path": "/es/articles/rio-chiriqui-y-rio-chiriqui-viejo-rafting",
+   "preview_path": "/preview/es/articles/rio-chiriqui-y-rio-chiriqui-viejo-rafting",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls05",
+   "title": "Tours Privados y 4x4 en El Valle de Antón: guías privados y precios",
+   "language": "es",
+   "keyword": "tour privado El Valle de Antón",
+   "live_path": "/es/articles/tours-privados-4x4-el-valle-de-anton",
+   "preview_path": "/preview/es/articles/tours-privados-4x4-el-valle-de-anton",
+   "staged": "2026-12-29"
+  }
+ ]
 }
