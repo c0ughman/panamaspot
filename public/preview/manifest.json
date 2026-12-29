@@ -42,6 +42,16 @@
   },
   {
    "batch": "2027-01-leadsectors28",
+   "id": "ls28",
+   "title": "Fishing in Bocas del Toro: Charters, Reef and Offshore Trips",
+   "language": "en",
+   "keyword": "fishing in Bocas del Toro",
+   "live_path": "/articles/fishing-in-bocas-del-toro-charters",
+   "preview_path": "/preview/articles/fishing-in-bocas-del-toro-charters",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
    "id": "ls10",
    "title": "Hotels in Boquete, Panama: Boutique, Coffee Estate and Town Hotels",
    "language": "en",
@@ -62,12 +72,102 @@
   },
   {
    "batch": "2027-01-leadsectors28",
+   "id": "ls27",
+   "title": "Panama Bay Fishing Charters from Panama City",
+   "language": "en",
+   "keyword": "Panama Bay fishing",
+   "live_path": "/articles/panama-bay-fishing-charters-panama-city",
+   "preview_path": "/preview/articles/panama-bay-fishing-charters-panama-city",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls19",
+   "title": "Boat Charter in Panama: Private Boats, Yachts and Day Charters",
+   "language": "en",
+   "keyword": "Panama boat charter",
+   "live_path": "/articles/panama-boat-charter-private-yachts",
+   "preview_path": "/preview/articles/panama-boat-charter-private-yachts",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls14",
+   "title": "Panama Coffee Tours and Coffee Farms: Boquete and Beyond",
+   "language": "en",
+   "keyword": "Panama coffee tour",
+   "live_path": "/articles/panama-coffee-tours-and-coffee-farms",
+   "preview_path": "/preview/articles/panama-coffee-tours-and-coffee-farms",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls16",
+   "title": "Pedasí Homes for Sale: Houses, Beachfront and Lots near Playa Venao",
+   "language": "en",
+   "keyword": "Pedasí homes for sale",
+   "live_path": "/articles/pedasi-homes-for-sale-beachfront-lots",
+   "preview_path": "/preview/articles/pedasi-homes-for-sale-beachfront-lots",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls18",
+   "title": "Playa Venao Vacation Rentals: Villas and Luxury Homes near Pedasí",
+   "language": "en",
+   "keyword": "Playa Venao vacation rentals",
+   "live_path": "/articles/playa-venao-vacation-rentals-villas",
+   "preview_path": "/preview/articles/playa-venao-vacation-rentals-villas",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls20",
+   "title": "Sailing in San Blas: Day Sails, Multi-Day Trips and Prices",
+   "language": "en",
+   "keyword": "San Blas sailing",
+   "live_path": "/articles/sailing-in-san-blas-panama",
+   "preview_path": "/preview/articles/sailing-in-san-blas-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls24",
+   "title": "Taboga Island Catamaran and Boat Tours from Panama City",
+   "language": "en",
+   "keyword": "Taboga island catamaran tour",
+   "live_path": "/articles/taboga-island-catamaran-boat-tours-panama-city",
+   "preview_path": "/preview/articles/taboga-island-catamaran-boat-tours-panama-city",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls17",
+   "title": "Where to Stay in Playa Venao: Hotels, Resorts and Villas",
+   "language": "en",
+   "keyword": "where to stay in Playa Venao",
+   "live_path": "/articles/where-to-stay-in-playa-venao",
+   "preview_path": "/preview/articles/where-to-stay-in-playa-venao",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
    "id": "ls06",
    "title": "White Water Rafting in Boquete, Panama: Chiriquí River Tours and Prices",
    "language": "en",
    "keyword": "rafting Boquete Panama",
    "live_path": "/articles/white-water-rafting-boquete-panama",
    "preview_path": "/preview/articles/white-water-rafting-boquete-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls22",
+   "title": "Yacht Rental in San Blas: Private Yacht Charters and Prices",
+   "language": "en",
+   "keyword": "yacht rental San Blas",
+   "live_path": "/articles/yacht-rental-san-blas-private-charters",
+   "preview_path": "/preview/articles/yacht-rental-san-blas-private-charters",
    "staged": "2026-12-29"
   },
   {
@@ -82,6 +182,16 @@
   },
   {
    "batch": "2027-01-leadsectors28",
+   "id": "ls15",
+   "title": "Bienes Raíces en Pedasí y Playa Venao: casas, lotes y terrenos en venta",
+   "language": "es",
+   "keyword": "casas en venta Pedasí",
+   "live_path": "/es/articles/bienes-raices-pedasi-playa-venao-casas-lotes",
+   "preview_path": "/preview/es/articles/bienes-raices-pedasi-playa-venao-casas-lotes",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
    "id": "ls04",
    "title": "Cabalgatas en El Valle de Antón: rutas a caballo, precios y dónde reservar",
    "language": "es",
@@ -92,12 +202,62 @@
   },
   {
    "batch": "2027-01-leadsectors28",
+   "id": "ls23",
+   "title": "Catamarán en Panamá: tours a Taboga y por la bahía desde Ciudad de Panamá",
+   "language": "es",
+   "keyword": "catamarán Panamá",
+   "live_path": "/es/articles/catamaran-panama-tours-taboga-bahia",
+   "preview_path": "/preview/es/articles/catamaran-panama-tours-taboga-bahia",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls21",
+   "title": "Catamarán y Velero en San Blas: alquiler, chárter privado y precios",
+   "language": "es",
+   "keyword": "catamarán San Blas",
+   "live_path": "/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
+   "preview_path": "/preview/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls01",
+   "title": "Excursiones de un Día en El Valle de Antón desde Ciudad de Panamá: tours guiados y precios",
+   "language": "es",
+   "keyword": "excursiones de un día El Valle de Antón",
+   "live_path": "/es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama",
+   "preview_path": "/preview/es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls26",
+   "title": "Fiestas en Yate y Paseos al Atardecer en Panamá: precios y qué incluye",
+   "language": "es",
+   "keyword": "fiesta en yate Panamá",
+   "live_path": "/es/articles/fiestas-en-yate-paseos-atardecer-panama",
+   "preview_path": "/preview/es/articles/fiestas-en-yate-paseos-atardecer-panama",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
    "id": "ls11",
    "title": "Hoteles en Boquete: los mejores hoteles y hoteles boutique",
    "language": "es",
    "keyword": "hoteles en Boquete",
    "live_path": "/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
    "preview_path": "/preview/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
+   "staged": "2026-12-29"
+  },
+  {
+   "batch": "2027-01-leadsectors28",
+   "id": "ls25",
+   "title": "Paseos en Yate por la Bahía de Panamá: rutas, duración y precios",
+   "language": "es",
+   "keyword": "paseos en yate Panamá",
+   "live_path": "/es/articles/paseos-en-yate-bahia-de-panama",
+   "preview_path": "/preview/es/articles/paseos-en-yate-bahia-de-panama",
    "staged": "2026-12-29"
   },
   {
