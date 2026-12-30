@@ -22,16 +22,6 @@
   },
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls03",
-   "title": "El Valle de Antón Day Tour from Panama City: Guided Tours Compared",
-   "language": "en",
-   "keyword": "El Valle de Antón tour from Panama City",
-   "live_path": "/articles/el-valle-de-anton-day-tour-from-panama-city",
-   "preview_path": "/preview/articles/el-valle-de-anton-day-tour-from-panama-city",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls12",
    "title": "Finca Dos Jefes Coffee Tour in Boquete: Visit, Tasting and Prices",
    "language": "en",
@@ -162,16 +152,6 @@
   },
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls22",
-   "title": "Yacht Rental in San Blas: Private Yacht Charters and Prices",
-   "language": "en",
-   "keyword": "yacht rental San Blas",
-   "live_path": "/articles/yacht-rental-san-blas-private-charters",
-   "preview_path": "/preview/articles/yacht-rental-san-blas-private-charters",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls08",
    "title": "Zipline and Horseback Riding in Boquete: Adventure Tours Beyond Rafting",
    "language": "en",
@@ -218,26 +198,6 @@
    "keyword": "catamarán San Blas",
    "live_path": "/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
    "preview_path": "/preview/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls01",
-   "title": "Excursiones de un Día en El Valle de Antón desde Ciudad de Panamá: tours guiados y precios",
-   "language": "es",
-   "keyword": "excursiones de un día El Valle de Antón",
-   "live_path": "/es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama",
-   "preview_path": "/preview/es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls26",
-   "title": "Fiestas en Yate y Paseos al Atardecer en Panamá: precios y qué incluye",
-   "language": "es",
-   "keyword": "fiesta en yate Panamá",
-   "live_path": "/es/articles/fiestas-en-yate-paseos-atardecer-panama",
-   "preview_path": "/preview/es/articles/fiestas-en-yate-paseos-atardecer-panama",
    "staged": "2026-12-29"
   },
   {

@@ -1602,6 +1602,36 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2026-12-29"),
     },
+    {
+      ...guide(
+        "es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama",
+        "https://panamaspot.com/images/social/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama-share.jpg",
+      { en: "articles/el-valle-de-anton-day-tour-from-panama-city", es: "es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama" },
+      ),
+      lastModified: new Date("2026-12-30"),
+    },
+    {
+      ...guide(
+        "articles/el-valle-de-anton-day-tour-from-panama-city",
+        "https://panamaspot.com/images/social/el-valle-de-anton-day-tour-from-panama-city-share.jpg",
+      { en: "articles/el-valle-de-anton-day-tour-from-panama-city", es: "es/articles/excursiones-un-dia-el-valle-de-anton-desde-ciudad-de-panama" },
+      ),
+      lastModified: new Date("2026-12-30"),
+    },
+    {
+      ...guide(
+        "articles/yacht-rental-san-blas-private-charters",
+        "https://panamaspot.com/images/social/yacht-rental-san-blas-private-charters-share.jpg",
+      ),
+      lastModified: new Date("2026-12-30"),
+    },
+    {
+      ...guide(
+        "es/articles/fiestas-en-yate-paseos-atardecer-panama",
+        "https://panamaspot.com/images/social/fiestas-en-yate-paseos-atardecer-panama-share.jpg",
+      ),
+      lastModified: new Date("2026-12-30"),
+    },
     // ── /PS-V2 guides ──
   ];
 }
