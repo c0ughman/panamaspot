@@ -2,32 +2,12 @@
  "pages": [
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls09",
-   "title": "Best Hotels in Boquete, Panama: Top Picks Compared",
-   "language": "en",
-   "keyword": "best hotels in Boquete",
-   "live_path": "/articles/best-hotels-in-boquete-panama",
-   "preview_path": "/preview/articles/best-hotels-in-boquete-panama",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls02",
    "title": "Canopy and Zipline in El Valle de Antón: Prices and What to Expect",
    "language": "en",
    "keyword": "canopy El Valle de Antón",
    "live_path": "/articles/canopy-zipline-el-valle-de-anton",
    "preview_path": "/preview/articles/canopy-zipline-el-valle-de-anton",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls12",
-   "title": "Finca Dos Jefes Coffee Tour in Boquete: Visit, Tasting and Prices",
-   "language": "en",
-   "keyword": "Finca Dos Jefes",
-   "live_path": "/articles/finca-dos-jefes-coffee-tour-boquete",
-   "preview_path": "/preview/articles/finca-dos-jefes-coffee-tour-boquete",
    "staged": "2026-12-29"
   },
   {
@@ -62,16 +42,6 @@
   },
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls27",
-   "title": "Panama Bay Fishing Charters from Panama City",
-   "language": "en",
-   "keyword": "Panama Bay fishing",
-   "live_path": "/articles/panama-bay-fishing-charters-panama-city",
-   "preview_path": "/preview/articles/panama-bay-fishing-charters-panama-city",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls19",
    "title": "Boat Charter in Panama: Private Boats, Yachts and Day Charters",
    "language": "en",
@@ -88,16 +58,6 @@
    "keyword": "Panama coffee tour",
    "live_path": "/articles/panama-coffee-tours-and-coffee-farms",
    "preview_path": "/preview/articles/panama-coffee-tours-and-coffee-farms",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls16",
-   "title": "Pedasí Homes for Sale: Houses, Beachfront and Lots near Playa Venao",
-   "language": "en",
-   "keyword": "Pedasí homes for sale",
-   "live_path": "/articles/pedasi-homes-for-sale-beachfront-lots",
-   "preview_path": "/preview/articles/pedasi-homes-for-sale-beachfront-lots",
    "staged": "2026-12-29"
   },
   {
@@ -198,16 +158,6 @@
    "keyword": "catamarán San Blas",
    "live_path": "/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
    "preview_path": "/preview/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls11",
-   "title": "Hoteles en Boquete: los mejores hoteles y hoteles boutique",
-   "language": "es",
-   "keyword": "hoteles en Boquete",
-   "live_path": "/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
-   "preview_path": "/preview/es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
    "staged": "2026-12-29"
   },
   {

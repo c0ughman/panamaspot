@@ -1632,6 +1632,43 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2026-12-30"),
     },
+    {
+      ...guide(
+        "articles/best-hotels-in-boquete-panama",
+        "https://panamaspot.com/images/social/best-hotels-in-boquete-panama-share.jpg",
+      { en: "articles/best-hotels-in-boquete-panama", es: "es/articles/hoteles-en-boquete-mejores-hoteles-boutique" },
+      ),
+      lastModified: new Date("2026-12-31"),
+    },
+    {
+      ...guide(
+        "es/articles/hoteles-en-boquete-mejores-hoteles-boutique",
+        "https://panamaspot.com/images/social/hoteles-en-boquete-mejores-hoteles-boutique-share.jpg",
+      { en: "articles/best-hotels-in-boquete-panama", es: "es/articles/hoteles-en-boquete-mejores-hoteles-boutique" },
+      ),
+      lastModified: new Date("2026-12-31"),
+    },
+    {
+      ...guide(
+        "articles/finca-dos-jefes-coffee-tour-boquete",
+        "https://panamaspot.com/images/social/finca-dos-jefes-coffee-tour-boquete-share.jpg",
+      ),
+      lastModified: new Date("2026-12-31"),
+    },
+    {
+      ...guide(
+        "articles/pedasi-homes-for-sale-beachfront-lots",
+        "https://panamaspot.com/images/social/pedasi-homes-for-sale-beachfront-lots-share.jpg",
+      ),
+      lastModified: new Date("2026-12-31"),
+    },
+    {
+      ...guide(
+        "articles/panama-bay-fishing-charters-panama-city",
+        "https://panamaspot.com/images/social/panama-bay-fishing-charters-panama-city-share.jpg",
+      ),
+      lastModified: new Date("2026-12-31"),
+    },
     // ── /PS-V2 guides ──
   ];
 }
