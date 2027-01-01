@@ -1669,6 +1669,27 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2026-12-31"),
     },
+    {
+      ...guide(
+        "articles/white-water-rafting-boquete-panama",
+        "https://panamaspot.com/images/social/white-water-rafting-boquete-panama-share.jpg",
+      ),
+      lastModified: new Date("2027-01-01"),
+    },
+    {
+      ...guide(
+        "articles/hotels-in-boquete-panama",
+        "https://panamaspot.com/images/social/hotels-in-boquete-panama-share.jpg",
+      ),
+      lastModified: new Date("2027-01-01"),
+    },
+    {
+      ...guide(
+        "articles/fishing-in-bocas-del-toro-charters",
+        "https://panamaspot.com/images/social/fishing-in-bocas-del-toro-charters-share.jpg",
+      ),
+      lastModified: new Date("2027-01-01"),
+    },
     // ── /PS-V2 guides ──
   ];
 }

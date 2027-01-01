@@ -12,26 +12,6 @@
   },
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls28",
-   "title": "Fishing in Bocas del Toro: Charters, Reef and Offshore Trips",
-   "language": "en",
-   "keyword": "fishing in Bocas del Toro",
-   "live_path": "/articles/fishing-in-bocas-del-toro-charters",
-   "preview_path": "/preview/articles/fishing-in-bocas-del-toro-charters",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls10",
-   "title": "Hotels in Boquete, Panama: Boutique, Coffee Estate and Town Hotels",
-   "language": "en",
-   "keyword": "hotels in Boquete Panama",
-   "live_path": "/articles/hotels-in-boquete-panama",
-   "preview_path": "/preview/articles/hotels-in-boquete-panama",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls13",
    "title": "Kotowa Coffee Tour in Boquete: The Farm, Tastings and Geisha",
    "language": "en",
@@ -98,16 +78,6 @@
    "keyword": "where to stay in Playa Venao",
    "live_path": "/articles/where-to-stay-in-playa-venao",
    "preview_path": "/preview/articles/where-to-stay-in-playa-venao",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls06",
-   "title": "White Water Rafting in Boquete, Panama: Chiriquí River Tours and Prices",
-   "language": "en",
-   "keyword": "rafting Boquete Panama",
-   "live_path": "/articles/white-water-rafting-boquete-panama",
-   "preview_path": "/preview/articles/white-water-rafting-boquete-panama",
    "staged": "2026-12-29"
   },
   {
