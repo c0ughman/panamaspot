@@ -1690,6 +1690,36 @@ function entries(): MetadataRoute.Sitemap {
       ),
       lastModified: new Date("2027-01-01"),
     },
+    {
+      ...guide(
+        "articles/canopy-zipline-el-valle-de-anton",
+        "https://panamaspot.com/images/social/canopy-zipline-el-valle-de-anton-share.jpg",
+      ),
+      lastModified: new Date("2027-01-02"),
+    },
+    {
+      ...guide(
+        "articles/panama-boat-charter-private-yachts",
+        "https://panamaspot.com/images/social/panama-boat-charter-private-yachts-share.jpg",
+      ),
+      lastModified: new Date("2027-01-02"),
+    },
+    {
+      ...guide(
+        "articles/sailing-in-san-blas-panama",
+        "https://panamaspot.com/images/social/sailing-in-san-blas-panama-share.jpg",
+      { en: "articles/sailing-in-san-blas-panama", es: "es/articles/catamaran-y-velero-en-san-blas-alquiler-precios" },
+      ),
+      lastModified: new Date("2027-01-02"),
+    },
+    {
+      ...guide(
+        "es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
+        "https://panamaspot.com/images/social/catamaran-y-velero-en-san-blas-alquiler-precios-share.jpg",
+      { en: "articles/sailing-in-san-blas-panama", es: "es/articles/catamaran-y-velero-en-san-blas-alquiler-precios" },
+      ),
+      lastModified: new Date("2027-01-02"),
+    },
     // ── /PS-V2 guides ──
   ];
 }

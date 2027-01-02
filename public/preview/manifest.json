@@ -2,32 +2,12 @@
  "pages": [
   {
    "batch": "2027-01-leadsectors28",
-   "id": "ls02",
-   "title": "Canopy and Zipline in El Valle de Antón: Prices and What to Expect",
-   "language": "en",
-   "keyword": "canopy El Valle de Antón",
-   "live_path": "/articles/canopy-zipline-el-valle-de-anton",
-   "preview_path": "/preview/articles/canopy-zipline-el-valle-de-anton",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
    "id": "ls13",
    "title": "Kotowa Coffee Tour in Boquete: The Farm, Tastings and Geisha",
    "language": "en",
    "keyword": "Kotowa coffee tour",
    "live_path": "/articles/kotowa-coffee-tour-boquete",
    "preview_path": "/preview/articles/kotowa-coffee-tour-boquete",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls19",
-   "title": "Boat Charter in Panama: Private Boats, Yachts and Day Charters",
-   "language": "en",
-   "keyword": "Panama boat charter",
-   "live_path": "/articles/panama-boat-charter-private-yachts",
-   "preview_path": "/preview/articles/panama-boat-charter-private-yachts",
    "staged": "2026-12-29"
   },
   {
@@ -48,16 +28,6 @@
    "keyword": "Playa Venao vacation rentals",
    "live_path": "/articles/playa-venao-vacation-rentals-villas",
    "preview_path": "/preview/articles/playa-venao-vacation-rentals-villas",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls20",
-   "title": "Sailing in San Blas: Day Sails, Multi-Day Trips and Prices",
-   "language": "en",
-   "keyword": "San Blas sailing",
-   "live_path": "/articles/sailing-in-san-blas-panama",
-   "preview_path": "/preview/articles/sailing-in-san-blas-panama",
    "staged": "2026-12-29"
   },
   {
@@ -118,16 +88,6 @@
    "keyword": "catamarán Panamá",
    "live_path": "/es/articles/catamaran-panama-tours-taboga-bahia",
    "preview_path": "/preview/es/articles/catamaran-panama-tours-taboga-bahia",
-   "staged": "2026-12-29"
-  },
-  {
-   "batch": "2027-01-leadsectors28",
-   "id": "ls21",
-   "title": "Catamarán y Velero en San Blas: alquiler, chárter privado y precios",
-   "language": "es",
-   "keyword": "catamarán San Blas",
-   "live_path": "/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
-   "preview_path": "/preview/es/articles/catamaran-y-velero-en-san-blas-alquiler-precios",
    "staged": "2026-12-29"
   },
   {
